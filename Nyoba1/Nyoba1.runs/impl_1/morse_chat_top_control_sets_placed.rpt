@@ -1,0 +1,94 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1.1 (win64) Build 6233196 Thu Sep 11 21:27:30 MDT 2025
+| Date         : Thu Nov 13 01:41:59 2025
+| Host         : Raiz11 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file morse_chat_top_control_sets_placed.rpt
+| Design       : morse_chat_top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    16 |
+|    Minimum number of control sets                        |    16 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    42 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    16 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     4 |
+| >= 6 to < 8        |     7 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              25 |           13 |
+| No           | No                    | Yes                    |              40 |           21 |
+| No           | Yes                   | No                     |               6 |            4 |
+| Yes          | No                    | No                     |              65 |           20 |
+| Yes          | No                    | Yes                    |              63 |           18 |
+| Yes          | Yes                   | No                     |              15 |            5 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+-------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |               Enable Signal               |             Set/Reset Signal             | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | sync_inst/h_count[9]_i_1_n_0              | sync_inst/v_count[9]_i_1_n_0             |                1 |              3 |         3.00 |
+|  clk_IBUF_BUFG | parser_inst/internal_ptr                  | reset_IBUF                               |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | ps2_kb_inst/internal_ascii_out            |                                          |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | ps2_kb_inst/bit_count                     |                                          |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | sync_inst/vga_pix_en                      | vga_disp_inst/p5_font_addr[7]_i_1_n_0    |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG |                                           | parser_inst/internal_morse_out_reg[18]_0 |                4 |              6 |         1.50 |
+|  clk_IBUF_BUFG | sync_inst/h_count[9]_i_1_n_0              |                                          |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG | chat_ctrl_inst/ptr_row[5]_i_1_n_0         | reset_IBUF                               |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG | sync_inst/vga_pix_en                      | sync_inst/h_count[9]_i_1_n_0             |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | chat_ctrl_inst/line_buffer_ptr[6]_i_1_n_0 | reset_IBUF                               |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | chat_ctrl_inst/submit_counter[0]_i_1_n_0  | reset_IBUF                               |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | chat_ctrl_inst/state_reg_n_0              | reset_IBUF                               |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG |                                           |                                          |               13 |             25 |         1.92 |
+|  clk_IBUF_BUFG | ps2_kb_inst/E[0]                          | reset_IBUF                               |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG |                                           | reset_IBUF                               |               21 |             40 |         1.90 |
+|  clk_IBUF_BUFG | sync_inst/vga_pix_en                      |                                          |               15 |             58 |         3.87 |
++----------------+-------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+
+
