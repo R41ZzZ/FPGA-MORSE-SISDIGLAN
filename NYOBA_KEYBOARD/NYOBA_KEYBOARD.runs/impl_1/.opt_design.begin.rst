@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command=".planAhead." Owner="MSI_" Host="RAIZ11" Pid="20964">
-    </Process>
-</ProcessHandle>

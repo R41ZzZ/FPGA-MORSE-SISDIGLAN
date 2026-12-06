@@ -1,7 +1,0 @@
-verilog xil_defaultlib -i "../../../../../../Xilinx/2025.1.1/Vivado/data/rsb/busdef" \
-"../../../../ProyekFixBismillah.gen/sources_1/ip/vram/sim/vram.v" \
-
-verilog xil_defaultlib "glbl.v"
-
-# Do not sort compile order
-nosort
